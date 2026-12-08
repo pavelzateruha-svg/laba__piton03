@@ -1,0 +1,21 @@
+{
+  "format_version": 1,
+  "items": [
+    {
+      "id": "m1",
+      "name": "Кот в коробке",
+      "category": "видео",
+      "year": 2020,
+      "duration_sec": 30,
+      "author": "Вася"
+    },
+    {
+      "id": "m1",
+      "name": "Танцующий пёс",
+      "category": "гиф",
+      "year": 2021,
+      "duration_sec": 5,
+      "author": "Петя"
+    }
+  ]
+}
